@@ -1,0 +1,10 @@
+# One nutrition point is half a drumstick on the hunger bar.
+# Saturation is the amount restored, as a number rather than a multiplier.
+raw-kelp:
+  nutrition: 1
+  saturation: 0.2
+
+# Vanilla dried kelp values.
+dried-kelp:
+  nutrition: 1
+  saturation: 0.6

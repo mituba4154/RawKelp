@@ -1,0 +1,7 @@
+name: RawKelp
+version: ${project.version}
+main: io.github.mituba4154.rawkelp.RawKelp
+api-version: '1.21.4'
+folia-supported: true
+author: mituba4154
+description: Eat raw kelp and configure the nutrition of both types of kelp.
