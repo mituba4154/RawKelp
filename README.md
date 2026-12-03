@@ -21,7 +21,7 @@ JDK 21 以上と Maven を使い、`mvn package` で `target/RawKelp-1.0.0.jar` 
 
 ## English
 
-Hold raw kelp and hold right-click while aiming at the air to eat it. Existing kelp works as well. Both types require an empty spot on the hunger bar.
+Hold raw kelp and hold right-click while aiming at the air to eat it. Existing kelp works as well. Both types can be eaten when the hunger bar is below full.
 
 RawKelp targets official Paper and Folia builds for Minecraft 1.21.4 through 26.3.
 
